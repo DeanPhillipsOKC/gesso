@@ -1,0 +1,3 @@
+# the pictures each probe got back (59 MB); the sheets are in docs/spikes/hold-still-*.jpg
+out/**/*.png
+out/**/*.jpg

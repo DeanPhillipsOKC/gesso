@@ -1,0 +1,365 @@
+{
+ "cow-removed": {
+  "bench": {
+   "outside": 0.0,
+   "mean_out": 0.0,
+   "inside": 0.874,
+   "outside_unaligned": 0.0,
+   "warp": null
+  },
+  "gpt-image": {
+   "outside": 0.0,
+   "mean_out": 1.9,
+   "inside": 0.869,
+   "outside_unaligned": 0.006,
+   "warp": [
+    0.999,
+    -0.0,
+    -0.019,
+    0.0,
+    1.001,
+    -1.171
+   ]
+  },
+  "flux-2": {
+   "outside": 0.762,
+   "mean_out": 25.1,
+   "inside": 0.964,
+   "outside_unaligned": 0.665,
+   "warp": [
+    0.997,
+    -0.007,
+    6.178,
+    -0.004,
+    1.027,
+    -7.289
+   ]
+  },
+  "flux-2-pro": {
+   "outside": 0.03,
+   "mean_out": 5.3,
+   "inside": 0.878,
+   "outside_unaligned": 0.034,
+   "warp": [
+    1.005,
+    -0.0,
+    -1.984,
+    0.0,
+    1.0,
+    -0.182
+   ]
+  },
+  "kontext": {
+   "outside": 0.436,
+   "mean_out": 10.3,
+   "inside": 0.958,
+   "outside_unaligned": 0.437,
+   "warp": [
+    1.005,
+    -0.003,
+    -1.741,
+    -0.0,
+    1.001,
+    -0.071
+   ]
+  },
+  "qwen-edit": {
+   "outside": 0.701,
+   "mean_out": 10.2,
+   "inside": 0.987,
+   "outside_unaligned": 0.678,
+   "warp": [
+    0.999,
+    -0.001,
+    0.06,
+    -0.0,
+    0.987,
+    3.542
+   ]
+  },
+  "qwen-edit-plus": {
+   "outside": 0.745,
+   "mean_out": 32.0,
+   "inside": 0.992,
+   "outside_unaligned": 0.871,
+   "warp": [
+    0.922,
+    -0.033,
+    39.931,
+    0.001,
+    1.142,
+    -55.174
+   ]
+  },
+  "nano-banana": {
+   "outside": 0.012,
+   "mean_out": 2.3,
+   "inside": 0.894,
+   "outside_unaligned": 0.121,
+   "warp": [
+    1.028,
+    -0.001,
+    -10.456,
+    -0.0,
+    1.0,
+    -1.04
+   ]
+  },
+  "seedream-4": {
+   "outside": 0.467,
+   "mean_out": 15.2,
+   "inside": 0.961,
+   "outside_unaligned": 0.478,
+   "warp": [
+    1.002,
+    -0.001,
+    -0.52,
+    -0.001,
+    0.995,
+    4.197
+   ]
+  }
+ },
+ "coat-back": {
+  "bench": {
+   "outside": 0.002,
+   "mean_out": 0.2,
+   "inside": 0.691,
+   "outside_unaligned": 0.002,
+   "warp": null
+  },
+  "gpt-image": {
+   "outside": 0.008,
+   "mean_out": 2.0,
+   "inside": 0.649,
+   "outside_unaligned": 0.01,
+   "warp": [
+    0.998,
+    0.0,
+    -0.007,
+    0.0,
+    0.999,
+    0.523
+   ]
+  },
+  "flux-2": {
+   "outside": 0.992,
+   "mean_out": 37.0,
+   "inside": 0.976,
+   "outside_unaligned": 0.987,
+   "warp": [
+    2.301,
+    0.785,
+    -1359.932,
+    0.26,
+    0.836,
+    -158.227
+   ]
+  },
+  "flux-2-pro": {
+   "outside": 0.039,
+   "mean_out": 5.0,
+   "inside": 0.725,
+   "outside_unaligned": 0.044,
+   "warp": [
+    1.005,
+    -0.0,
+    -1.72,
+    -0.0,
+    1.0,
+    0.22
+   ]
+  },
+  "kontext": {
+   "outside": 0.508,
+   "mean_out": 11.6,
+   "inside": 0.736,
+   "outside_unaligned": 0.454,
+   "warp": [
+    1.019,
+    0.035,
+    -14.741,
+    -0.001,
+    1.032,
+    -7.063
+   ]
+  },
+  "qwen-edit": {
+   "outside": 0.428,
+   "mean_out": 8.7,
+   "inside": 0.928,
+   "outside_unaligned": 0.451,
+   "warp": [
+    0.999,
+    -0.001,
+    0.778,
+    0.0,
+    0.996,
+    2.466
+   ]
+  },
+  "qwen-edit-plus": {
+   "outside": 0.965,
+   "mean_out": 25.8,
+   "inside": 0.993,
+   "outside_unaligned": 0.981,
+   "warp": [
+    0.933,
+    0.002,
+    28.664,
+    0.001,
+    1.165,
+    -98.755
+   ]
+  },
+  "nano-banana": {
+   "outside": 0.041,
+   "mean_out": 3.0,
+   "inside": 0.856,
+   "outside_unaligned": 0.145,
+   "warp": [
+    1.028,
+    -0.0,
+    -10.178,
+    0.0,
+    1.0,
+    -0.815
+   ]
+  },
+  "seedream-4": {
+   "outside": 0.422,
+   "mean_out": 9.8,
+   "inside": 0.833,
+   "outside_unaligned": 0.423,
+   "warp": [
+    1.003,
+    -0.0,
+    -0.626,
+    -0.001,
+    1.001,
+    0.379
+   ]
+  }
+ },
+ "grass-back": {
+  "bench": {
+   "outside": 0.001,
+   "mean_out": 0.1,
+   "inside": 0.74,
+   "outside_unaligned": 0.001,
+   "warp": null
+  },
+  "gpt-image": {
+   "outside": 0.021,
+   "mean_out": 2.5,
+   "inside": 0.777,
+   "outside_unaligned": 0.021,
+   "warp": [
+    0.999,
+    -0.0,
+    0.399,
+    0.0,
+    1.0,
+    -0.106
+   ]
+  },
+  "flux-2": {
+   "outside": 0.768,
+   "mean_out": 15.4,
+   "inside": 0.936,
+   "outside_unaligned": 0.763,
+   "warp": [
+    0.992,
+    -0.005,
+    5.004,
+    -0.005,
+    1.003,
+    2.665
+   ]
+  },
+  "flux-2-pro": {
+   "outside": 0.583,
+   "mean_out": 10.7,
+   "inside": 0.909,
+   "outside_unaligned": 0.588,
+   "warp": [
+    1.004,
+    -0.001,
+    -1.361,
+    -0.0,
+    0.998,
+    1.092
+   ]
+  },
+  "kontext": {
+   "outside": 0.692,
+   "mean_out": 17.1,
+   "inside": 0.868,
+   "outside_unaligned": 0.684,
+   "warp": [
+    0.975,
+    -0.002,
+    6.868,
+    -0.01,
+    1.001,
+    2.558
+   ]
+  },
+  "qwen-edit": {
+   "outside": 0.792,
+   "mean_out": 16.5,
+   "inside": 0.981,
+   "outside_unaligned": 0.817,
+   "warp": [
+    0.999,
+    0.013,
+    -15.788,
+    -0.003,
+    0.957,
+    7.762
+   ]
+  },
+  "qwen-edit-plus": {
+   "outside": 0.345,
+   "mean_out": 12.6,
+   "inside": 0.643,
+   "outside_unaligned": 0.817,
+   "warp": [
+    0.893,
+    0.0,
+    52.549,
+    0.0,
+    1.182,
+    -111.21
+   ]
+  },
+  "nano-banana": {
+   "outside": 0.078,
+   "mean_out": 3.9,
+   "inside": 0.727,
+   "outside_unaligned": 0.169,
+   "warp": [
+    1.026,
+    -0.001,
+    -9.009,
+    0.001,
+    0.998,
+    -0.693
+   ]
+  },
+  "seedream-4": {
+   "outside": 0.286,
+   "mean_out": 10.2,
+   "inside": 0.793,
+   "outside_unaligned": 0.308,
+   "warp": [
+    0.995,
+    -0.002,
+    1.001,
+    0.003,
+    1.001,
+    -1.465
+   ]
+  }
+ }
+}
