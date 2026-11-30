@@ -1,0 +1,127 @@
+{"label": "layers highland-cow 4", "endpoint": "fal-ai/qwen-image-layered", "price": 0.1, "seconds": 21.6, "ok": true}
+{"label": "layers highland-cow 8", "endpoint": "fal-ai/qwen-image-layered", "price": 0.1, "seconds": 34.2, "ok": true}
+{"label": "layers birch-grove 6", "endpoint": "fal-ai/qwen-image-layered", "price": 0.1, "seconds": 58.2, "ok": true}
+{"label": "layers sleeping-cat 6", "endpoint": "fal-ai/qwen-image-layered", "price": 0.1, "seconds": 82.9, "ok": true}
+{"label": "layers highland-cow 6 prompted", "endpoint": "fal-ai/qwen-image-layered", "price": 0.1, "seconds": 36.9, "ok": true}
+{"label": "edit coat-back qwen-edit", "endpoint": "fal-ai/qwen-image-edit", "price": 0.03, "seconds": 12.5, "ok": true}
+{"label": "edit cow-removed qwen-edit", "endpoint": "fal-ai/qwen-image-edit", "price": 0.03, "seconds": 18.6, "ok": true}
+{"label": "edit grass-back qwen-edit", "endpoint": "fal-ai/qwen-image-edit", "price": 0.03, "seconds": 27.6, "ok": true}
+{"label": "edit cow-removed kontext", "endpoint": "fal-ai/flux-pro/kontext", "price": 0.04, "seconds": 6.3, "ok": true}
+{"label": "edit coat-back flux-2", "endpoint": "fal-ai/flux-2/edit", "price": 0.03, "seconds": 9.3, "ok": true}
+{"label": "edit cow-removed nano-banana", "endpoint": "fal-ai/nano-banana/edit", "price": 0.039, "seconds": 9.5, "ok": true}
+{"label": "edit cow-removed flux-2", "endpoint": "fal-ai/flux-2/edit", "price": 0.03, "seconds": 9.5, "ok": true}
+{"label": "edit cow-removed flux-2-pro", "endpoint": "fal-ai/flux-2-pro/edit", "price": 0.045, "seconds": 12.6, "ok": true}
+{"label": "edit cow-removed qwen-edit-plus", "endpoint": "fal-ai/qwen-image-edit-plus", "price": 0.03, "seconds": 15.4, "ok": true}
+{"label": "edit cow-removed seedream-4", "endpoint": "fal-ai/bytedance/seedream/v4/edit", "price": 0.03, "seconds": 15.6, "ok": true}
+{"label": "edit cow-removed gpt-image", "endpoint": "gpt-image-2.5-sunburst", "price": 0.02, "ok": true}
+{"label": "edit coat-back kontext", "endpoint": "fal-ai/flux-pro/kontext", "price": 0.04, "seconds": 12.2, "ok": true}
+{"label": "edit coat-back flux-2-pro", "endpoint": "fal-ai/flux-2-pro/edit", "price": 0.045, "seconds": 15.2, "ok": true}
+{"label": "edit coat-back nano-banana", "endpoint": "fal-ai/nano-banana/edit", "price": 0.039, "seconds": 12.2, "ok": true}
+{"label": "edit grass-back flux-2", "endpoint": "fal-ai/flux-2/edit", "price": 0.03, "seconds": 9.1, "ok": true}
+{"label": "edit coat-back gpt-image", "endpoint": "gpt-image-2.5-sunburst", "price": 0.02, "ok": true}
+{"label": "edit grass-back flux-2-pro", "endpoint": "fal-ai/flux-2-pro/edit", "price": 0.045, "seconds": 15.6, "ok": true}
+{"label": "edit grass-back kontext", "endpoint": "fal-ai/flux-pro/kontext", "price": 0.04, "seconds": 12.2, "ok": true}
+{"label": "edit grass-back nano-banana", "endpoint": "fal-ai/nano-banana/edit", "price": 0.039, "seconds": 12.2, "ok": true}
+{"label": "edit coat-back qwen-edit-plus", "endpoint": "fal-ai/qwen-image-edit-plus", "price": 0.03, "seconds": 30.3, "ok": true}
+{"label": "edit coat-back seedream-4", "endpoint": "fal-ai/bytedance/seedream/v4/edit", "price": 0.03, "seconds": 30.3, "ok": true}
+{"label": "edit grass-back seedream-4", "endpoint": "fal-ai/bytedance/seedream/v4/edit", "price": 0.03, "seconds": 24.3, "ok": true}
+{"label": "edit grass-back qwen-edit-plus", "endpoint": "fal-ai/qwen-image-edit-plus", "price": 0.03, "seconds": 30.6, "ok": true}
+{"label": "edit grass-back gpt-image", "endpoint": "gpt-image-2.5-sunburst", "price": 0.02, "ok": true}
+{"label": "sam3 probe cow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow far-hills", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow loch", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.4, "ok": true}
+{"label": "sam3 highland-cow hillside", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.4, "ok": true}
+{"label": "sam3 highland-cow sky", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow bushes", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow clouds", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow meadow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow horns", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat window-sky", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat trees", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow cow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 sleeping-cat wall", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat window-frame", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat blanket", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat sill", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 sleeping-cat cat", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 birch-grove glow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove far-trunks", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove mist", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove pines", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove bushes", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove rock", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove ground", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove birches", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 birch-grove canopy", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove fallen-leaves", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 debug cow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 highland-cow bushes", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 highland-cow horns", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.4, "ok": true}
+{"label": "sam3 highland-cow clouds", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.4, "ok": true}
+{"label": "sam3 highland-cow hillside", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow sky", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow cow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 sleeping-cat wall", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat window-frame", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat sill", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat cat", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat blanket", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 birch-grove ground", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove rock", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow far-hills", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow loch", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow meadow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat window-sky", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat trees", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove glow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove far-trunks", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove mist", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove bushes", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove pines", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove birches", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 birch-grove canopy", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove fallen-leaves", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow loch multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 highland-cow far-hills multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.4, "ok": true}
+{"label": "sam3 highland-cow bushes multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow clouds multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow sky multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow hillside multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.6, "ok": true}
+{"label": "sam3 highland-cow meadow multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow cow multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow horns multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat window-sky multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat trees multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat wall multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat window-frame multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove glow multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat blanket multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat cat multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove far-trunks multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 sleeping-cat sill multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.4, "ok": true}
+{"label": "sam3 birch-grove mist multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove pines multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove bushes multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove ground multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove rock multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove birches multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove canopy multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove fallen-leaves multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 highland-cow far-hills multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.3, "ok": true}
+{"label": "sam3 sleeping-cat trees multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.4, "ok": true}
+{"label": "sam3 highland-cow meadow multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 sleeping-cat window-sky multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 birch-grove glow multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "sam3 highland-cow loch multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.8, "ok": true}
+{"label": "sam3 birch-grove far-trunks multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove mist multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove pines multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove bushes multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove birches multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
+{"label": "sam3 birch-grove canopy multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "sam3 birch-grove fallen-leaves multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "paint-check kit-cow sky", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "paint-check kit-cow cow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "paint-check kit-cow horns", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "paint-check cat-3.1 garden-trees", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}

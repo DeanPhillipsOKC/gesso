@@ -1,0 +1,18 @@
+{
+ "images": "8 images",
+ "timings": {
+  "inference": 31.32280885199998
+ },
+ "seed": 936588806,
+ "has_nsfw_concepts": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "prompt": null
+}

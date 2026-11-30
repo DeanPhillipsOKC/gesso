@@ -1,0 +1,25 @@
+{
+ "image": {
+  "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA4QAAASwCAYAAA...(685990)",
+  "width": 900,
+  "height": 1200,
+  "content_type": "image/png"
+ },
+ "masks": [
+  {
+   "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA4QAAASwCAYAAA...(685990)",
+   "width": 900,
+   "height": 1200,
+   "content_type": "image/png"
+  }
+ ],
+ "metadata": [
+  {
+   "index": 0,
+   "score": null,
+   "box": null
+  }
+ ],
+ "scores": null,
+ "boxes": null
+}

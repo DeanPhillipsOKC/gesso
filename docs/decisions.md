@@ -433,6 +433,17 @@ with the date.
   engine as what makes the pictures. As a measure (how many strokes a step asks for) it was not tried properly and
   stays open.
 
+- **Hold-still models: layers, six other edit models and outlines by name are dropped (2026-11-30, owner's call).**
+  Three probes on fal.ai looked for step pictures that can't move (`docs/spikes/hold-still-models.md`, about $2.27).
+  Qwen-Image-Layered splits a finish into layers of its own choosing, not the plan's, at about half size, with ghosts
+  (#167). Given the chain's own erase requests, gpt-image held still best; flux-2, flux-2-pro, kontext,
+  qwen-image-edit, qwen-image-edit-plus and seedream-4 each repainted much of the picture on at least one request (29
+  to 99% of it changed) or added a thing they were told not to (flux-2-pro, a fence post). SAM 3 outlines things
+  cleanly by a plain noun, but a check found that measuring paints inside the outlines fixed 1 of 4 paints far from
+  their names, and fencing renders inside them covers 3 of 25 known problems. Owner: "Drop the spike." Don't
+  re-propose these without a new reason. Not decided by this: nano-banana as the chain's second try when gpt-image
+  leaves a thing standing (it took the cow's tall grass off completely, and redrew the cow on a "back" request).
+
 ## How we work
 
 - **Same approach as RepBunny (2026-10-19):** automate as much as possible, built up bit by bit.
