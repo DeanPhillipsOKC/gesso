@@ -16,7 +16,7 @@ Code and results: `spike/experiments/hold_still/` (`fal.py` the queue client, `l
 |---|---|---|
 | 1 | Split the finish into see-through layers (Qwen-Image-Layered, #167) | **Drop.** It splits into 3 to 5 layers of its own choosing, not the plan's, at about 550 by 740 pixels, with ghosts and copies, and a prompt doesn't steer it. |
 | 2 | Gesso's own erase requests sent to seven other edit models | **Drop six; a small spike for one (nano-banana) as a second try.** gpt-image holds still best by far. Only nano-banana comes near, and it took the tall grass off completely where gpt-image leaves blades. It redrew the cow when asked to take only the coat off. |
-| 3 | Find each thing by its plan name (SAM 3) | **Worth a spike.** Clean outlines with no boxes for solid things (the cow, both horns, the cat, the blanket, the window frame, the rock, eight birch trunks). The plan's descriptive names often find nothing; a plain noun per thing does. Mist, glow and undergrowth aren't found, and things that run into each other (hillside and meadow, clouds and sky) come back as one shape. |
+| 3 | Find each thing by its plan name (SAM 3) | **Drop, after a check (below).** Clean outlines with no boxes for solid things (the cow, both horns, the cat, the blanket, the window frame, the rock, eight birch trunks), and a plain noun per thing finds what the plan's descriptive names don't. But the use worth having, measuring each paint inside its thing, fixed 1 of the 4 paints flagged far from their names, and the fence it gives a render covers 3 of 25 known problems. |
 
 ## 1. Layers (`fal-ai/qwen-image-layered`)
 
@@ -124,7 +124,7 @@ doesn't, it mostly finds nothing at all. The wrong shapes it did give: the wall 
 trunks), and three where neighbours run together (the hillside with the meadow, the cloud streaks with the whole
 sky, "grass" with the hillside).
 
-**Worth a spike.** Gesso's subjects and solid things are what it finds, and those are the units whose renders do
+**First reading: worth a spike** (replaced by the check below). Gesso's subjects and solid things are what it finds, and those are the units whose renders do
 the damage (a subject's "back" render spreading into the meadow, a block-in turning into fur). The spike: the plan
 writer adds a plain noun for each thing (`seg: "cow"`); SAM 3 finds each one on the finish once a lesson; a
 "behind" or "back" render on a found thing is kept only inside its outline (widened a little), with `erase3`'s guard
@@ -132,6 +132,41 @@ as now everywhere else; the fact sheet and the Where pictures take the outline's
 can't separate (mist, glow, a meadow under a hillside) keep today's guard. An outline stops a render changing
 anything outside its thing, whichever model renders; it doesn't stop a model redrawing the thing inside its own
 outline, as nano-banana's smaller cow did.
+
+### The check: would outlines fix the paints? (2026-11-30, after the owner asked)
+
+The owner asked what selecting a thing would do for a lesson, and didn't want a spike that leads to little. Two uses:
+
+- **Fence each render inside its thing.** Of the 25 known problems on the four newest lessons (the v4 gate's three,
+  whose runs without the stop rule repeat the same ones, and the kit cow), 3 are a render changing something outside
+  its thing (the far trunks' step painting the top of a pine; the wall step taking out the leaves in the window; a
+  dark hump in the kit cow's sky). The guard already stops most stray change. The bigger
+  chain fault, a thing that won't erase (the mist, the fallen leaves, the meadow grass), happens inside the thing.
+- **Measure each paint inside its thing.** "A paint measured far from its name" is the most common problem, 9 of the
+  25. Paints are fitted to everything a unit changed (`steps3.fit`), which can hold more than the thing.
+
+The second was checked for about 4 cents (`spike/experiments/hold_still/paint_check.py`, results in
+`out/paint_check.json`). Only lessons with their chain saved could be re-fitted: the kit cow and the v3.1 gate's
+bench (the v4 gate's bench kept no chain). Today's `steps3.fit` flags 4 paints on them, the kit cow's three matching
+its review. Each flagged paint's unit was cut to its thing's SAM 3 outline (a plain noun, every match, widened 1% of
+the long side) and the paints fitted again.
+
+![Each flagged paint: the plan's color, as measured now, and as measured inside the outline](hold-still-paint-check.jpg)
+
+| Paint | Plan | Measured now | Inside the outline | |
+|---|---|---|---|---|
+| Soft sky blue (kit cow) | #9cb0d8 | #4e648b, off by 30 | #afbfce, off by 15 | fixed |
+| Horn cream (kit cow) | #e4d6b4 | #a68c65, off by 27 | #c3a176, off by 21 | under the line (25), but still a tan, not a cream |
+| Coat gold (kit cow) | #dc9a3e | #ad5f28, off by 26 | #ad5f28, off by 26 | no change |
+| Leaf green (cat, 3.1) | #5e8a68 | #82a4ad, off by 28 | #7ca3ad, off by 28 | no change |
+
+The sky blue was pulled dark by the slate hump the sky's render left low on the right (a kit cow known problem),
+which is outside the sky's outline. The other three are the colors the image model really painted: the coat is rust,
+the horns tan, the window's trees blue-gray. An outline can't change those; a recipe from the plan's color, or a
+render asked again, could.
+
+**Drop.** One clear fix in four paints (the same sky hump the fence would catch), and the fence for 3 problems in 25,
+isn't the improvement a spike should buy.
 
 ## Cost
 
@@ -145,7 +180,8 @@ carry no price. The per-call guesses (10 cents a layer split, 3 to 4.5 cents an 
 | Seven edit models × 3 requests | 21 | $0.73 |
 | gpt-image (OpenAI, low) × 3 | 3 | $0.06 |
 | SAM 3 (most calls were re-asks: a misread mask format, then all matches, then plain words) | 94 | $0.94 |
-| **Total** | 123 | **about $2.23** (the rows are rounded) |
+| SAM 3 for the paint check | 4 | $0.04 |
+| **Total** | 127 | **about $2.27** (the rows are rounded) |
 
 ## Notes for whoever runs the spikes
 

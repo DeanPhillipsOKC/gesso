@@ -1,0 +1,46 @@
+[
+ {
+  "lesson": "kit-cow",
+  "paint": "Soft sky blue",
+  "plan": "#9cb0d8",
+  "before": "#4e648b",
+  "before_off": 29.6,
+  "after": "#afbfce",
+  "after_off": 14.6,
+  "still_far": false,
+  "outline_share": 0.192
+ },
+ {
+  "lesson": "kit-cow",
+  "paint": "Coat gold",
+  "plan": "#dc9a3e",
+  "before": "#ad5f28",
+  "before_off": 26.1,
+  "after": "#ad5f28",
+  "after_off": 26.1,
+  "still_far": true,
+  "outline_share": 0.236
+ },
+ {
+  "lesson": "kit-cow",
+  "paint": "Horn cream",
+  "plan": "#e4d6b4",
+  "before": "#a68c65",
+  "before_off": 27.3,
+  "after": "#c3a176",
+  "after_off": 20.9,
+  "still_far": false,
+  "outline_share": 0.017
+ },
+ {
+  "lesson": "cat-3.1",
+  "paint": "Leaf green",
+  "plan": "#5e8a68",
+  "before": "#82a4ad",
+  "before_off": 28.3,
+  "after": "#7ca3ad",
+  "after_off": 28.2,
+  "still_far": true,
+  "outline_share": 0.042
+ }
+]

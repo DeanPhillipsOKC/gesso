@@ -121,3 +121,7 @@
 {"label": "sam3 birch-grove birches multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.2, "ok": true}
 {"label": "sam3 birch-grove canopy multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
 {"label": "sam3 birch-grove fallen-leaves multi", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "paint-check kit-cow sky", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.5, "ok": true}
+{"label": "paint-check kit-cow cow", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "paint-check kit-cow horns", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
+{"label": "paint-check cat-3.1 garden-trees", "endpoint": "fal-ai/sam-3/image", "price": 0.01, "seconds": 3.1, "ok": true}
