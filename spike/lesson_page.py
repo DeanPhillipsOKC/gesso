@@ -227,38 +227,67 @@ def title_for(lesson: dict, folder: Path | None = None) -> str:
     return f"{' '.join(words).title() or 'Painting'} Lesson"
 
 
-def darkener(p: dict, base: dict) -> str:
-    """The tube a darker version of `base` adds: of the colored tubes in the two recipes, the one whose share goes up
-    most ("ultramarine"). Empty when the recipes don't say (no parts, or no colored tube's share goes up)."""
+def _shares(q: dict) -> dict[str, float]:
+    """Each tube's share of a paint's recipe (its mix's parts), {} when the page has no parts for it."""
+    parts = (q.get("mix") or {}).get("parts") or {}
+    total = sum(parts.values())
+    return {t: v / total for t, v in parts.items()} if total else {}
+
+
+def added(p: dict, base: dict) -> str:
+    """How version `p` is mixed from `base`, by their recipes: "white", "ultramarine" or "a little red": the tube whose
+    share of the recipe goes up most, of those that move the mix the way it goes. A version's recipe mixes lighter or
+    darker than its base's by its `mixed_hex` (by the colors measured from the painting when a paint has none); when
+    the two are closer than plan3.LIGHTER the direction isn't trusted and any tube that goes up will do. "a little"
+    when its share goes up by under a tenth. Empty when no tube's share goes up (the recipes don't say how)."""
     import mixing
+    import plan3
 
-    def shares(q: dict) -> dict[str, float]:
-        parts = (q.get("mix") or {}).get("parts") or {}
-        total = sum(parts.values())
-        return {t: v / total for t, v in parts.items()} if total else {}
+    mine, theirs = _shares(p), _shares(base)
+    up = {t: mine[t] - theirs.get(t, 0.0) for t in mine if mine[t] - theirs.get(t, 0.0) > 0}
+    if not up:
+        return ""
 
-    mine, theirs = shares(p), shares(base)
-    up = {t: s - theirs.get(t, 0.0) for t, s in mine.items() if mixing.short_name(t) != "white"}
-    t = max(up, key=up.get) if up else None
-    return mixing.short_name(t) if t and up[t] > 0 else ""
+    def light(q: dict) -> float | None:
+        h = (q.get("mix") or {}).get("mixed_hex") or q.get("hex")
+        return mixing.lightness(h) if h else None
+
+    a, b = light(p), light(base)
+    fits = up
+    if a is not None and b is not None and abs(a - b) >= plan3.LIGHTER:
+        def tube_light(t: str) -> float | None:
+            try:
+                return mixing._lab(mixing.tube_rgb(t))[0]
+            except Exception:  # noqa: BLE001  (a tube with no known pigment says nothing about the way it goes)
+                return None
+        lighter = a > b
+        fits = {t: u for t, u in up.items() if tube_light(t) is not None and (tube_light(t) > b) == lighter} or up
+    t = max(fits, key=fits.get)
+    name = mixing.short_name(t)
+    return name if name == "white" or fits[t] >= 0.1 else f"a little {name}"
 
 
 def tint_of(p: dict, paints: list[dict]) -> str:
-    """A tint or shade ("of" another paint): "(Sky plus white)" when it is lighter than that paint, "(Hill violet
-    plus a little ultramarine)" when it is darker, naming the tube its recipe adds most. A plan's own "plus" is said
-    as it is. Empty for any other paint, so a version 1 page is unchanged. A darker version was said "plus white"
-    whatever it was until 2026-11-30: a version 3 plan never says "plus"."""
+    """A tint or shade ("of" another paint), said as how to mix it from that paint: "(Sky plus white)", "(Hill violet
+    plus ultramarine)", by the two recipes (`added`). A plan's own "plus" is said as it is. With no recipes, a lighter
+    version is "plus white"; a page with no colors either (version 1) reads "plus white" as before. When nothing says
+    how, "(a version of Sky)". Empty for any other paint. Until 2026-11-30 a version 3 lesson's versions all read
+    "plus white", darker ones too."""
     if not p.get("of"):
         return ""
     base = next((q for q in paints if q.get("id") == p["of"]), None)
     main = base["name"] if base else p["of"]
     plus = p.get("plus")
-    if not plus and base and p.get("hex") and base.get("hex"):
-        import mixing
-        if mixing.lightness(p["hex"]) < mixing.lightness(base["hex"]):
-            tube = darkener(p, base)
-            plus = f"a little {tube}" if tube else "a little of a dark paint"
-    return f'<span class="small">({e(main)} plus {e(plus or "white")})</span> '
+    if not plus and base and (_shares(p) or _shares(base)):
+        plus = added(p, base)
+    elif not plus and base and p.get("hex") and base.get("hex"):
+        import mixing  # no recipes to go by: only a lighter version is said to be "plus white"
+        plus = "white" if mixing.lightness(p["hex"]) > mixing.lightness(base["hex"]) else ""
+    else:
+        plus = plus or "white"
+    if not plus:
+        return f'<span class="small">(a version of {e(main)})</span> '
+    return f'<span class="small">({e(main)} plus {e(plus)})</span> '
 
 
 def v2_part(name: str, *args):

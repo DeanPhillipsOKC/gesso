@@ -9,8 +9,10 @@ like or contains, and the patch number for fixes. The numbers before 0.9.0 were 
 ## POC 2.3.1 (2026-11-30)
 A fix to the page.
 - A darker version of a paint was labeled "plus white", as a lighter one is: the kit cow's darker ridge paint read
-  "(Hazy violet plus white)", the published cow's "Deep violet (Hill violet plus white)". A darker version now names
-  the tube its recipe adds most ("Hazy violet plus a little ultramarine"); a lighter one is still "plus white".
+  "(Hazy violet plus white)", the published cow's "Deep violet (Hill violet plus white)". A version now says how its
+  recipe is mixed from its base's: the tube whose share goes up most, of those that move the mix the way it goes
+  ("Hazy violet plus ultramarine", "a little" for a small rise). A lighter version says white only when its recipe
+  adds white, and one whose recipe doesn't say how reads "(a version of Hazy violet)".
 
 ## POC 2.3.0 (2026-11-27)
 A kit lesson, as a trial (#316, `docs/spikes/kit-finish.md`): off unless the run is started with `--kit`. Without
