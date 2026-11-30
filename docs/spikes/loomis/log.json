@@ -1,0 +1,50 @@
+[
+ {
+  "run": "highland-cow-base",
+  "kind": "base",
+  "prompt": "Painting process step by step.",
+  "frames": 81,
+  "seconds": 633,
+  "dry": false
+ },
+ {
+  "run": "sleeping-cat-base",
+  "kind": "base",
+  "prompt": "Painting process step by step.",
+  "frames": 81,
+  "seconds": 493,
+  "dry": false
+ },
+ {
+  "run": "birch-grove-base",
+  "kind": "base",
+  "prompt": "Painting process step by step.",
+  "frames": 81,
+  "seconds": 493,
+  "dry": false
+ },
+ {
+  "run": "highland-cow-acrylic",
+  "kind": "acrylic",
+  "prompt": "<acrylic> Painting process step by step. The image depicts a shaggy brown highland cow with curved horns standing in tall golden-green grass on a hillside at sunset, with violet hills, a small lake and a gold and blue sky behind.",
+  "frames": 81,
+  "seconds": 497,
+  "dry": false
+ },
+ {
+  "run": "sleeping-cat-acrylic",
+  "kind": "acrylic",
+  "prompt": "<acrylic> Painting process step by step. The image depicts a gray tabby cat asleep on a yellow knitted blanket on a brown wooden windowsill, with a blue wall behind and a white window frame with green leaves outside.",
+  "frames": 81,
+  "seconds": 493,
+  "dry": false
+ },
+ {
+  "run": "birch-grove-acrylic",
+  "kind": "acrylic",
+  "prompt": "<acrylic> Painting process step by step. The image depicts white birch trunks with dark marks in a misty blue forest, with golden and orange autumn leaves overhead and on the ground, dark green pines and a gray rock by a path.",
+  "frames": 81,
+  "seconds": 493,
+  "dry": false
+ }
+]
