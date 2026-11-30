@@ -85,7 +85,7 @@ def main():
             sheet.paste(Image.fromarray(img).resize((W, H), Image.LANCZOS), (x, 36))
             if heat is not None:
                 r = res[m]
-                dr.text((x, H + 44), f"off-target {r['outside']:.0%}", fill=(160, 0, 120), font=font)
+                dr.text((x, H + 44), f"off-target {round(100 * r['outside'])}%", fill=(160, 0, 120), font=font)
                 sheet.paste(Image.fromarray(heat).resize((W, H), Image.LANCZOS), (x, H + 72))
             else:
                 reg = img.copy()

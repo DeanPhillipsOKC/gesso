@@ -1,0 +1,7 @@
+{
+ "note": "run inline, not by layers.py: layers.py's body plus this prompt, num_layers 6",
+ "prompt": "An acrylic painting split into layers, back to front, each a whole thing with what is behind it complete: 1 the sunset sky with its cloud streaks; 2 the far violet hills and the pale loch; 3 the green hillside with its bushes; 4 the meadow; 5 the highland cow with its horns; 6 the tall grass and seed heads in front of the cow.",
+ "images": "6 images",
+ "timings": {"inference": 20.253070068999932},
+ "seed": 230249297
+}
