@@ -5,7 +5,11 @@ Code: `spike/experiments/loomis_probe/` (`probe.py`, `run.sh`). Results: `docs/s
 and the video for each run, and `log.json`). Every frame of every run was downloaded too (504 files) and is not in
 the repo.
 
-**No verdict: this only shows what the model does.** It is the owner's call whether it earns a proper spike.
+**Verdict: no spike (owner's call, 2026-11-30).** The owner looked at the six runs: "It's interesting but I don't
+know that we need to make a spike out of it. It's hard to follow and objects shift around and sometimes flatten like
+the cats blanket. I might have considered it as a free option but it requires rented gpu pods." Don't re-propose it
+unless it becomes free to run or a later version holds things in place. To record in `docs/decisions.md` once #317,
+which also edits that file, has merged.
 
 ## What it is
 
