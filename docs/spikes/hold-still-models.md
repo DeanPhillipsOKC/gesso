@@ -16,7 +16,7 @@ Code and results: `spike/experiments/hold_still/` (`fal.py` the queue client, `l
 |---|---|---|
 | 1 | Split the finish into see-through layers (Qwen-Image-Layered, #167) | **Drop.** It splits into 3 to 5 layers of its own choosing, not the plan's, at about 550 by 740 pixels, with ghosts and copies, and a prompt doesn't steer it. |
 | 2 | Gesso's own erase requests sent to seven other edit models | **Drop six; a small spike for one (nano-banana) as a second try.** gpt-image holds still best by far. Only nano-banana comes near, and it took the tall grass off completely where gpt-image leaves blades. It redrew the cow when asked to take only the coat off. |
-| 3 | Find each thing by its plan name (SAM 3) | **Drop, after a check (below).** Clean outlines with no boxes for solid things (the cow, both horns, the cat, the blanket, the window frame, the rock, eight birch trunks), and a plain noun per thing finds what the plan's descriptive names don't. But the use worth having, measuring each paint inside its thing, fixed 1 of the 4 paints flagged far from their names, and the fence it gives a render covers 3 of 25 known problems. |
+| 3 | Find each thing by its plan name (SAM 3) | **Drop, after a check (below); the owner agreed on 2026-11-30.** Clean outlines with no boxes for solid things (the cow, both horns, the cat, the blanket, the window frame, the rock, eight birch trunks), and a plain noun per thing finds what the plan's descriptive names don't. But the use worth having, measuring each paint inside its thing, fixed 1 of the 4 paints flagged far from their names, and the fence it gives a render covers 3 of 25 known problems. |
 
 ## 1. Layers (`fal-ai/qwen-image-layered`)
 
