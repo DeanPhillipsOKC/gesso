@@ -6,6 +6,14 @@ What each Gesso version added to the lessons it makes. Every lesson is stamped w
 While Gesso is a proof of concept (POC), the minor number goes up for anything that changes what a lesson looks
 like or contains, and the patch number for fixes. The numbers before 0.9.0 were given afterward, from the history.
 
+## POC 2.3.1 (2026-11-30)
+A fix to the page.
+- A darker version of a paint was labeled "plus white", as a lighter one is: the kit cow's darker ridge paint read
+  "(Hazy violet plus white)", the published cow's "Deep violet (Hill violet plus white)". A version now says how its
+  recipe is mixed from its base's: the tube whose share goes up most, of those that move the mix the way it goes
+  ("Hazy violet plus ultramarine", "a little" for a small rise). A lighter version says white only when its recipe
+  adds white, and one whose recipe doesn't say how reads "(a version of Hazy violet)".
+
 ## POC 2.3.0 (2026-11-27)
 A kit lesson, as a trial (#316, `docs/spikes/kit-finish.md`): off unless the run is started with `--kit`. Without
 it a lesson is made as at 2.2.0.
