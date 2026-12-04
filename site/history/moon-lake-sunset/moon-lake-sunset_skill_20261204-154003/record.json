@@ -1,0 +1,158 @@
+{
+  "photo": "moon-lake-sunset",
+  "run": "moon-lake-sunset_skill_20261204-154003",
+  "started": "2026-12-04 15:40",
+  "publishes": [
+    {
+      "n": 1,
+      "digest": "54c4ce3699510878",
+      "strip": "strip-1.jpg",
+      "published_with": {
+        "version": "POC 1.3.0",
+        "commit": "b0458eb",
+        "dirty": false,
+        "published": "2026-12-04"
+      },
+      "made_with": {
+        "version": "POC 1.3.0",
+        "commit": "b0458eb",
+        "published": "2026-12-04"
+      },
+      "provenance": {
+        "kind": "hands-off",
+        "sealed": "2026-12-04T15:54:50"
+      },
+      "palette": "",
+      "technique": "acrylic-paint-along-beginner",
+      "canvas": null,
+      "metrics": {
+        "steps": 21,
+        "words": 2822,
+        "tubes": 5,
+        "cost_usd": 0.083,
+        "minutes": 0.8,
+        "paid_renders": 2,
+        "redos": 0,
+        "review_problems": 0,
+        "text_problems": 0,
+        "minutes_total": 10.8,
+        "checks": {
+          "long_steps": 0,
+          "long_instructions": 0,
+          "paints_not_listed": 0,
+          "unreachable_paints": 0,
+          "texture_jumps": 0,
+          "duplicate_recipes": 0,
+          "undocumented_diagrams": 0
+        }
+      },
+      "steps": [
+        {
+          "id": "sky-blend",
+          "name": "Blend the sunset sky, blue to gold",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "moon-shape",
+          "name": "Build the pale moon disc",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "moon-shade",
+          "name": "Shade the moon's blue patches",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "moon-light",
+          "name": "Light the moon's left rim",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "clouds-base",
+          "name": "Lay in the pink clouds",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "clouds-light",
+          "name": "Light the clouds' gold undersides",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "sun",
+          "name": "Paint the half sun",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "water-base",
+          "name": "Lay in the blue lake",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "water-teal",
+          "name": "Streak in the teal water",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "water-ripples",
+          "name": "Dash in the ripples",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "path-first",
+          "name": "Lay the first layer of the sun's path",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "path-bright",
+          "name": "Brighten the middle of the path",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "hill-base",
+          "name": "Lay in the olive hill",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "hill-green",
+          "name": "Add the green on the hill",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "hill-sun",
+          "name": "Add the sunlit grass on the hilltop",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "bank-base",
+          "name": "Lay in the brown shore",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "bank-green",
+          "name": "Add the grassy streaks on the shore",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "pines-dark",
+          "name": "Stamp the dark pines",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "pines-light",
+          "name": "Tap the sunny side of the pines",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "grass-blades",
+          "name": "Pull up the grass blades",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "grass-light",
+          "name": "Catch the light on the blades",
+          "made_with": "composite:from-finish"
+        }
+      ]
+    }
+  ]
+}
