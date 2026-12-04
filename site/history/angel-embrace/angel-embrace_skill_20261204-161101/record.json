@@ -1,0 +1,177 @@
+{
+  "photo": "angel-embrace",
+  "run": "angel-embrace_skill_20261204-161101",
+  "started": "2026-12-04 16:11",
+  "publishes": [
+    {
+      "n": 1,
+      "digest": "2899cc3907bf565e",
+      "strip": "strip-1.jpg",
+      "published_with": {
+        "version": "POC 2.3.1",
+        "commit": "94261ff",
+        "dirty": false,
+        "published": "2026-12-04"
+      },
+      "made_with": {
+        "version": "POC 2.3.1",
+        "commit": "94261ff",
+        "published": "2026-12-04"
+      },
+      "provenance": {
+        "kind": "hands-off",
+        "sealed": "2026-12-04T16:53:00"
+      },
+      "palette": "",
+      "technique": "acrylic-paint-along-beginner",
+      "canvas": {
+        "w_in": 12.0,
+        "h_in": 16.0,
+        "orientation": "portrait"
+      },
+      "metrics": {
+        "steps": 24,
+        "words": 2787,
+        "tubes": 5,
+        "cost_usd": 0.815,
+        "minutes": 9.8,
+        "paid_renders": 40,
+        "redos": 0,
+        "review_problems": 0,
+        "text_problems": 3,
+        "minutes_total": 42.0,
+        "checks": {
+          "long_steps": 0,
+          "long_instructions": 0,
+          "paints_not_listed": 0,
+          "unreachable_paints": 0,
+          "texture_jumps": 1,
+          "duplicate_recipes": 0,
+          "undocumented_diagrams": 0
+        }
+      },
+      "steps": [
+        {
+          "id": "blend-sky",
+          "name": "Blend the sky and the glow",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "blend-green",
+          "name": "Blend the green middle band",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "blend-ground",
+          "name": "Blend the fiery ground",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "dab-green-light",
+          "name": "Dry-brush light patches on the green",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "darken-ground",
+          "name": "Dry-brush dark red into the bottom",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "block-in-wings",
+          "name": "Block in the wings",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "flick-violet-feathers",
+          "name": "Flick the violet feathers",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "flick-pink-tips",
+          "name": "Flick the pink wing tips",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "block-in-man",
+          "name": "Block in the man's silhouette",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "block-in-woman",
+          "name": "Block in the woman in deep red",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "swirl-rose-pink",
+          "name": "Curve the rose pink swirls",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "swirl-pale-pink",
+          "name": "Light the swirls with pale pink",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "wrap-man-hand",
+          "name": "Wrap the man's hand around her",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "line-spirals",
+          "name": "Line in the three spirals",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "block-in-hands",
+          "name": "Block in the reaching arms",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-arm-tops",
+          "name": "Light the tops of the arms",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "line-fingers",
+          "name": "Line the fingers",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "press-leaves",
+          "name": "Press in the falling leaves",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "pull-roots",
+          "name": "Pull the dark roots",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-roots",
+          "name": "Catch the light on the roots",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "build-compass",
+          "name": "Build the gold compass disc",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "rim-compass",
+          "name": "Paint the compass rim and loop",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-compass",
+          "name": "Light the compass face",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "star-compass",
+          "name": "Paint the compass star",
+          "made_with": "composite:from-finish"
+        }
+      ]
+    }
+  ]
+}

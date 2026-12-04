@@ -490,5 +490,53 @@
       }
     ],
     "known": 5
+  },
+  {
+    "slug": "angel-embrace",
+    "title": "A winged couple embracing above a rainbow background of sky",
+    "subject": "A winged couple embracing above a rainbow background of sky, green and fiery ground, with two hands reaching toward each other, roots below and a small compass in the corner",
+    "steps": 24,
+    "canvas": "12 x 16 in",
+    "tubes": 5,
+    "version": "POC 2.3.1",
+    "published": "2026-12-04",
+    "source": "angel-embrace_skill_20261204-161101",
+    "versions": [
+      {
+        "id": "20261204-161101",
+        "version": "POC 2.3.1",
+        "when": "2026-12-04 16:11",
+        "guessed": false,
+        "kind": "steps erased back from the finish",
+        "steps": 24,
+        "href": "lessons/angel-embrace/",
+        "current": true
+      }
+    ],
+    "known": 3
+  },
+  {
+    "slug": "moon-lake-sunset",
+    "title": "A sunset over a lake: a big pale moon in a blue-to-pink-to-gold sky",
+    "subject": "A sunset over a lake: a big pale moon in a blue-to-pink-to-gold sky with two pink clouds, a half-set sun with a gold path on turquoise water, a grassy headland with a brown bank and a row of pines on the right, and tall reed blades across the bottom left.",
+    "steps": 23,
+    "canvas": "12 x 16 in",
+    "tubes": 5,
+    "version": "POC 2.3.1",
+    "published": "2026-12-04",
+    "source": "moon-lake-sunset_skill_20261204-161049",
+    "versions": [
+      {
+        "id": "20261204-161049",
+        "version": "POC 2.3.1",
+        "when": "2026-12-04 16:10",
+        "guessed": false,
+        "kind": "steps erased back from the finish",
+        "steps": 23,
+        "href": "lessons/moon-lake-sunset/",
+        "current": true
+      }
+    ],
+    "known": 1
   }
 ]
