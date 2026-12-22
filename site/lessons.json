@@ -538,5 +538,29 @@
       }
     ],
     "known": 1
+  },
+  {
+    "slug": "pine-point-sunset",
+    "title": "A yellow sun setting over blue water",
+    "subject": "A yellow sun setting over blue water, seen past tall grass, with a row of pines on a grassy point",
+    "steps": 21,
+    "canvas": "12 x 16 in",
+    "tubes": 5,
+    "version": "POC 2.3.1",
+    "published": "2026-12-22",
+    "source": "pine-point-sunset_skill_20261222-165555",
+    "versions": [
+      {
+        "id": "20261222-165555",
+        "version": "POC 2.3.1",
+        "when": "2026-12-22 16:55",
+        "guessed": false,
+        "kind": "steps erased back from the finish",
+        "steps": 21,
+        "href": "lessons/pine-point-sunset/",
+        "current": true
+      }
+    ],
+    "known": 8
   }
 ]

@@ -1,0 +1,162 @@
+{
+  "photo": "pine-point-sunset",
+  "run": "pine-point-sunset_skill_20261222-165555",
+  "started": "2026-12-22 16:55",
+  "publishes": [
+    {
+      "n": 1,
+      "digest": "a3724762aa60180b",
+      "strip": "strip-1.jpg",
+      "published_with": {
+        "version": "POC 2.3.1",
+        "commit": "3bc2f1a",
+        "dirty": false,
+        "published": "2026-12-22"
+      },
+      "made_with": {
+        "version": "POC 2.3.1",
+        "commit": "3bc2f1a",
+        "published": "2026-12-22"
+      },
+      "provenance": {
+        "kind": "hands-off",
+        "sealed": "2026-12-22T17:26:22"
+      },
+      "palette": "",
+      "technique": "acrylic-paint-along-beginner",
+      "canvas": {
+        "w_in": 12.0,
+        "h_in": 16.0,
+        "orientation": "portrait"
+      },
+      "metrics": {
+        "steps": 21,
+        "words": 2913,
+        "tubes": 5,
+        "cost_usd": 0.744,
+        "minutes": 7.2,
+        "paid_renders": 37,
+        "redos": 0,
+        "review_problems": 0,
+        "text_problems": 8,
+        "minutes_total": 30.5,
+        "checks": {
+          "long_steps": 0,
+          "long_instructions": 0,
+          "paints_not_listed": 0,
+          "unreachable_paints": 3,
+          "texture_jumps": 0,
+          "duplicate_recipes": 0,
+          "undocumented_diagrams": 0
+        }
+      },
+      "steps": [
+        {
+          "id": "blend-sky",
+          "name": "Blend the sunset sky",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "block-in-sun",
+          "name": "Block in the half sun",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-sun",
+          "name": "Curve pale arcs through the sun",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "lay-clouds",
+          "name": "Circle in the pink clouds",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-cloud-tops",
+          "name": "Soften the cloud tops with pale pink",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "glow-cloud-bottoms",
+          "name": "Dry-brush the glow under the clouds",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "lay-water",
+          "name": "Lay in the water",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "streak-water",
+          "name": "Streak in the lighter water",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "lay-path",
+          "name": "Dash in the orange path",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "brighten-path",
+          "name": "Brighten the middle of the path",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "block-in-bank",
+          "name": "Block in the brown point",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "shade-bank",
+          "name": "Shade the low side of the point",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-bank",
+          "name": "Dry-brush the rusty light",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "lay-bank-grass",
+          "name": "Curve in the olive grass",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "shade-bank-grass",
+          "name": "Shade the grass away from the sun",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-bank-grass",
+          "name": "Catch the sun on the crest",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "stamp-pines",
+          "name": "Stamp the seven dark pines",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-pines",
+          "name": "Tap the sun onto the pines",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "pull-blades",
+          "name": "Pull up the dark blades",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "light-blades",
+          "name": "Stroke olive up the blades",
+          "made_with": "composite:from-finish"
+        },
+        {
+          "id": "tip-blades",
+          "name": "Line the tips with yellow",
+          "made_with": "composite:from-finish"
+        }
+      ]
+    }
+  ]
+}
